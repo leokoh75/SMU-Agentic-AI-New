@@ -1,5 +1,3 @@
-import React from 'react';
-
 function ConflictCenter() {
   return (
     <div className="max-w-7xl mx-auto grid grid-cols-12 gap-lg">
